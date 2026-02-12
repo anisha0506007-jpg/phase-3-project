@@ -1,0 +1,92 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:linear-gradient(to right top, #4e4397, #4c49a2, #4950ad, #4456b9, #3d5dc4, #3f65c7, #436cca, #4774cc, #597ec6, #6b88c0, #7c92b9, #8e9bb1);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+background-image: linear-gradient(to right top, #7667d3, #7273d6, #717ed8, #7288d9, #7692d9, #7f9bdb, #88a3dc, #92acdd, #a0b7e1, #aec1e4, #bccce8, #cbd7eb);    padding:20px;
+    border-radius:10px;
+    width:350px;
+    box-shadow:0 0 10px black;
+    text-align:center;
+    justify-content: center;
+}
+
+#questions{
+    font-size:20px;
+    margin:15px 0;
+}
+
+.option-btn{
+    display:block;
+    width:100%;
+    margin:5px 0;
+    padding:10px;
+    border-radius:5px;
+    cursor:pointer;
+    background:white;
+    transition:0.3s;
+}
+
+.option-btn:hover{
+    background:#f0f0f0;
+}
+
+#next-btn{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    background:green;
+    color:white;
+    cursor:pointer;
+}
+
+#next-btn:hover{
+    background:darkgreen;
+}
+
+.hide{
+    display:none;
+}
+.option-btn {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.option-btn.correct {
+    background-color: #4CAF50; 
+    color: white;
+}
+
+.option-btn.wrong {
+    background-color: #f44336; 
+    color: white;
+}
+.restart-btn{
+    margin-top:15px;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border:none;
+     background: #1e6120; 
+    color: whitesmoke; 
+}
+.restart-btn:hover{
+    background: #08500a; 
+    color: whitesmoke;
+}
